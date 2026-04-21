@@ -1,0 +1,74 @@
+{
+  "card-t1-l.svg": {
+    "variant": "hero",
+    "size": "small",
+    "intrinsic_w": 180,
+    "intrinsic_h": 220,
+    "viewbox_w": 292,
+    "viewbox_h": 332
+  },
+  "card-t1-c.svg": {
+    "variant": "square",
+    "size": "large",
+    "intrinsic_w": 224,
+    "intrinsic_h": 240,
+    "viewbox_w": 336,
+    "viewbox_h": 352
+  },
+  "card-t1-r.svg": {
+    "variant": "grid4",
+    "size": "small",
+    "intrinsic_w": 180,
+    "intrinsic_h": 220,
+    "viewbox_w": 292,
+    "viewbox_h": 332
+  },
+  "card-t2-l.svg": {
+    "variant": "square",
+    "size": "small",
+    "intrinsic_w": 180,
+    "intrinsic_h": 220,
+    "viewbox_w": 292,
+    "viewbox_h": 332
+  },
+  "card-t2-c.svg": {
+    "variant": "grid4",
+    "size": "large",
+    "intrinsic_w": 224,
+    "intrinsic_h": 240,
+    "viewbox_w": 336,
+    "viewbox_h": 352
+  },
+  "card-t2-r.svg": {
+    "variant": "hero",
+    "size": "small",
+    "intrinsic_w": 180,
+    "intrinsic_h": 220,
+    "viewbox_w": 292,
+    "viewbox_h": 332
+  },
+  "card-t3-l.svg": {
+    "variant": "grid4",
+    "size": "small",
+    "intrinsic_w": 180,
+    "intrinsic_h": 220,
+    "viewbox_w": 292,
+    "viewbox_h": 332
+  },
+  "card-t3-c.svg": {
+    "variant": "hero",
+    "size": "large",
+    "intrinsic_w": 224,
+    "intrinsic_h": 240,
+    "viewbox_w": 336,
+    "viewbox_h": 352
+  },
+  "card-t3-r.svg": {
+    "variant": "square",
+    "size": "small",
+    "intrinsic_w": 180,
+    "intrinsic_h": 220,
+    "viewbox_w": 292,
+    "viewbox_h": 332
+  }
+}
