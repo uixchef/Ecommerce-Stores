@@ -169,7 +169,12 @@ const initialFor = (firstStage: StageKey) => {
 //              the next tick. SHRINK, BEHIND, and GROW all use the
 //              same ARRIVE so all three cards visually settle at the
 //              same instant.
-const TICK_MS = 3000
+// TICK_MS - TWEEN_S * 1000 = the silent gap between one transition
+// finishing and the next one starting. Tightened to 200ms so the
+// carousel reads as nearly continuous — there's still a brief beat
+// where the card sits at front-center (the in-tween hold of 315ms
+// from ARRIVE=0.85 to TWEEN_S end), but no extended dead time after.
+const TICK_MS = 2300
 const TWEEN_S = 2.1
 const EASE: [number, number, number, number] = [0.32, 0, 0.2, 1]
 const ARRIVE = 0.85
