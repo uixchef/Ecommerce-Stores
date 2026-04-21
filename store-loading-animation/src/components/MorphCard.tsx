@@ -106,7 +106,6 @@ const LAYOUTS: Record<Variant, Record<MorphState, Layout>> = {
 // dimensions don't shift the SVG bounding box around.
 export const SVG_W = 336
 export const SVG_H = 352
-const SHADOW_PAD_X = (SVG_W - 224) / 2 // = 56
 const SHADOW_PAD_Y = (SVG_H - 240) / 2 // = 56
 
 // Stage size needs to know the maximum body footprint to allocate room.
